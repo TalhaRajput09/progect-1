@@ -1,0 +1,21 @@
+ from flask import Flask, render_template, request, redirect, url_for
+
+app = Flask(__name__)
+
+@app.route('/')
+def index():
+    return render_template('index.html')
+
+@app.route('/submit_form', methods=['POST'])
+def submit_form():
+    name = request.form.get('name')
+    email = request.form.get('email')
+    message = request.form.get('message')
+    
+    # Handle form submission (e.g., save data, send email)
+    print(f"Form submitted! Name: {name}, Email: {email}, Message: {message}")
+    
+    return redirect(url_for('index'))
+
+if __name__ == "__main__":
+    app.run(debug=True)

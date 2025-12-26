@@ -1,0 +1,21 @@
+body{
+    background-color: rgb(196, 191, 191);
+    
+}
+*{
+    color: green;
+    text-transform: uppercase;
+}
+h1{
+    text-shadow: 3px 3px 10px blue;
+}
+.text{
+    background-color: rgb(203, 55, 55);
+}
+#bahria{
+    background-color: purple;
+
+}
+p > a{
+    background-color: aquamarine
+}
